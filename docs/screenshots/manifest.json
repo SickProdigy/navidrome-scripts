@@ -1,0 +1,15 @@
+{
+  "screenshots": [
+    {
+      "file": "navidrome-scripts-overview.png",
+      "alt": "Navidrome logo at the centre of a music-library workflow, with smaller Beets and Lidarr logos, playlist cards, album folders and a library server",
+      "kind": "illustration",
+      "created": "2026-12-14",
+      "primary": true,
+      "public": true,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f66025253d5532bc6bc6afb5e7f939297740fb7558d080fd374aa85bd80f11d2"
+    }
+  ]
+}

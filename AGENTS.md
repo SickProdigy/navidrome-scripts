@@ -7,3 +7,5 @@
 - Never open live service SQLite databases over network shares. Use APIs or offline exports.
 - Keep tag changes and file moves separate, preview-first, and preserve originals and file modification times.
 - Use semantic versioning: minor bumps for substantial features and patch bumps for small fixes. Keep unreleased work clearly marked until published.
+
+- Public portfolio artwork and future screenshots live in `docs/screenshots/`, with relative README links and `manifest.json` metadata. Mark generated covers as illustrations; never give them a screenshot capture date. The portfolio currently imports them manually.

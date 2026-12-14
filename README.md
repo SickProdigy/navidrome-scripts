@@ -1,5 +1,7 @@
 # navidrome-scripts
 
+![Navidrome logo at the centre of a music-library workflow, with smaller Beets and Lidarr logos, playlist cards, album folders and a library server](docs/screenshots/navidrome-scripts-overview.png)
+
 Tools for Navidrome ratings and music library review.
 
 | Command | Purpose |
@@ -467,3 +469,8 @@ TO_RATING=2
 ```
 
 The script prefers `PASSWORD` when both password and token are provided.
+
+## Screenshots and artwork
+
+The README header is conceptual project artwork. Public preview assets and their
+selection metadata live in [docs/screenshots](docs/screenshots/README.md).
